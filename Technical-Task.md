@@ -50,4 +50,4 @@
 
 
 ## Контакты
-<img width="782" alt="Контакты" src="https://user-images.githubusercontent.com/55987935/224832417-256c8035-7afa-4e27-99d1-589ed0fa1d26.png">
+<img width="745" alt="Контакты" src="https://user-images.githubusercontent.com/55987935/224835801-7a92e27b-b904-467e-9bbf-811f28e315c7.png">
