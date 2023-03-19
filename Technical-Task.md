@@ -47,6 +47,11 @@
 * Репозиторий - Github.
 * Ведение проекта - Github Projects.
 
+### Архитектура Приложения
+<img width="967" alt="Application" src="https://user-images.githubusercontent.com/55987935/226212173-f18fc72d-2019-4491-a9da-7355f3a4a6fc.png">
+
+### Архитектура Базы Данных
+<img width="795" alt="DB" src="https://user-images.githubusercontent.com/55987935/226212198-94ea030b-0110-4d83-bd35-85cfe1ef5c4d.png">
 
 
 ## Контакты
