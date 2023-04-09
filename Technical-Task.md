@@ -53,6 +53,13 @@
 ### Архитектура Базы Данных
 <img width="795" alt="DB" src="https://user-images.githubusercontent.com/55987935/226212198-94ea030b-0110-4d83-bd35-85cfe1ef5c4d.png">
 
+### API
+
+#### Работа в ЛС
+<img width="1259" alt="Снимок экрана 2023-04-09 в 16 46 08" src="https://user-images.githubusercontent.com/55987935/230777273-4a4df8a4-01e9-4d73-bc8f-553687161d30.png">
+
+#### Работа в Группе
+<img width="1235" alt="Снимок экрана 2023-04-09 в 16 45 56" src="https://user-images.githubusercontent.com/55987935/230777281-4b1438d5-ac12-4f33-8568-0264b8839bdc.png">
 
 ## Контакты
 <img width="745" alt="Контакты" src="https://user-images.githubusercontent.com/55987935/224835801-7a92e27b-b904-467e-9bbf-811f28e315c7.png">
