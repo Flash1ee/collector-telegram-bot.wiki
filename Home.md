@@ -1,3 +1,3 @@
-Welcome to the collector-telegram-bot wiki!
+Wiki Коллектор Телеграмм Бота
 
 [Техническое задание](wiki/Technical-Task)
